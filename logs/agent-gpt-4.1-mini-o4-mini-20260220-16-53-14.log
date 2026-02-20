@@ -1,0 +1,134 @@
+[2026-02-20T16:53:14.132633] === Sales Rep Agent started ===
+[2026-02-20T16:53:14.132633] Reason model: o4-mini
+[2026-02-20T16:53:14.132633] Classify model: gpt-4.1-mini
+[2026-02-20T16:53:14.132633] API: responses
+[2026-02-20T16:53:14.132633] Endpoint: https://sales-rep-usecase-resource.services.ai.azure.com/
+[2026-02-20T16:53:14.132633] Stream: False
+[2026-02-20T16:53:14.134654] 
+============================================================
+[RUN 1] Input: Show me the percentiles for sales performance
+============================================================
+[2026-02-20T16:53:14.136661] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:14.136661]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:17.328818]   METRICS [classify]: model=gpt-4.1-mini elapsed=3.199s tokens={in=182, out=17, reasoning=0, cached=0, total=199} status=completed
+[2026-02-20T16:53:17.328818]   Tool selected: get_sales_statistics
+[2026-02-20T16:53:17.328818]   -> action=get_sales_statistics
+[2026-02-20T16:53:17.328818] ROUTING: action='get_sales_statistics' -> execute
+[2026-02-20T16:53:17.338674] NODE execute_tool: action=get_sales_statistics args={}
+[2026-02-20T16:53:17.338674]   -> result: {"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}
+[2026-02-20T16:53:17.339190] NODE ask_followup: iteration=1
+[2026-02-20T16:53:17.339190]   -> done (reached max iterations 1)
+[2026-02-20T16:53:17.339190] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:17.339190] FINISHED: result='{"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}' response='' iterations=1
+[2026-02-20T16:53:18.340275] 
+============================================================
+[RUN 2] Input: Show me the percentiles for sales performance
+============================================================
+[2026-02-20T16:53:18.340666] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:18.340666]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:19.668891]   METRICS [classify]: model=gpt-4.1-mini elapsed=1.328s tokens={in=182, out=17, reasoning=0, cached=0, total=199} status=completed
+[2026-02-20T16:53:19.668891]   Tool selected: get_sales_statistics
+[2026-02-20T16:53:19.668891]   -> action=get_sales_statistics
+[2026-02-20T16:53:19.668891] ROUTING: action='get_sales_statistics' -> execute
+[2026-02-20T16:53:19.668891] NODE execute_tool: action=get_sales_statistics args={}
+[2026-02-20T16:53:19.668891]   -> result: {"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}
+[2026-02-20T16:53:19.668891] NODE ask_followup: iteration=1
+[2026-02-20T16:53:19.668891]   -> done (reached max iterations 1)
+[2026-02-20T16:53:19.668891] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:19.668891] FINISHED: result='{"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}' response='' iterations=1
+[2026-02-20T16:53:19.699070] 
+============================================================
+[RUN 1] Input: What were the sales in 2024 Q3?
+============================================================
+[2026-02-20T16:53:19.699070] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:19.699070]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:20.944041]   METRICS [classify]: model=gpt-4.1-mini elapsed=1.244s tokens={in=185, out=17, reasoning=0, cached=0, total=202} status=completed
+[2026-02-20T16:53:20.944041]   Tool selected: get_quarter_data
+[2026-02-20T16:53:20.944041]   -> action=get_quarter_data
+[2026-02-20T16:53:20.945047] ROUTING: action='get_quarter_data' -> execute
+[2026-02-20T16:53:20.945047] NODE execute_tool: action=get_quarter_data args={}
+[2026-02-20T16:53:20.945047]   -> result: {"quarter": 1, "sales": 4272692.65}
+[2026-02-20T16:53:20.945047] NODE ask_followup: iteration=1
+[2026-02-20T16:53:20.945047]   -> done (reached max iterations 1)
+[2026-02-20T16:53:20.945047] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:20.946058] FINISHED: result='{"quarter": 1, "sales": 4272692.65}' response='' iterations=1
+[2026-02-20T16:53:21.946907] 
+============================================================
+[RUN 2] Input: What were the sales in 2024 Q3?
+============================================================
+[2026-02-20T16:53:21.947434] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:21.947434]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:23.094748]   METRICS [classify]: model=gpt-4.1-mini elapsed=1.147s tokens={in=185, out=17, reasoning=0, cached=0, total=202} status=completed
+[2026-02-20T16:53:23.095755]   Tool selected: get_quarter_data
+[2026-02-20T16:53:23.095755]   -> action=get_quarter_data
+[2026-02-20T16:53:23.095755] ROUTING: action='get_quarter_data' -> execute
+[2026-02-20T16:53:23.095755] NODE execute_tool: action=get_quarter_data args={}
+[2026-02-20T16:53:23.095755]   -> result: {"quarter": 1, "sales": 4272692.65}
+[2026-02-20T16:53:23.095755] NODE ask_followup: iteration=1
+[2026-02-20T16:53:23.095755]   -> done (reached max iterations 1)
+[2026-02-20T16:53:23.095755] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:23.096755] FINISHED: result='{"quarter": 1, "sales": 4272692.65}' response='' iterations=1
+[2026-02-20T16:53:23.097425] 
+============================================================
+[RUN 1] Input: Compare 2022 Q1 to 2025 Q4
+============================================================
+[2026-02-20T16:53:23.098952] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:23.098952]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:24.818177]   METRICS [classify]: model=gpt-4.1-mini elapsed=1.718s tokens={in=186, out=24, reasoning=0, cached=0, total=210} status=completed
+[2026-02-20T16:53:24.818177]   Tool selected: compare_quarters
+[2026-02-20T16:53:24.818177]   -> action=compare_quarters
+[2026-02-20T16:53:24.818177] ROUTING: action='compare_quarters' -> execute
+[2026-02-20T16:53:24.818177] NODE execute_tool: action=compare_quarters args={}
+[2026-02-20T16:53:24.818177]   -> result: {"from_quarter": 1, "to_quarter": 16, "from_sales": 4272692.65, "to_sales": 4473887.24, "delta": 201194.58999999985, "pct_change": 4.7, "direction": "up"}
+[2026-02-20T16:53:24.819187] NODE ask_followup: iteration=1
+[2026-02-20T16:53:24.819187]   -> done (reached max iterations 1)
+[2026-02-20T16:53:24.819187] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:24.819187] FINISHED: result='{"from_quarter": 1, "to_quarter": 16, "from_sales": 4272692.65, "to_sales": 4473887.24, "delta": 201' response='' iterations=1
+[2026-02-20T16:53:25.820207] 
+============================================================
+[RUN 2] Input: Compare 2022 Q1 to 2025 Q4
+============================================================
+[2026-02-20T16:53:25.820207] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:25.820207]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:27.111677]   METRICS [classify]: model=gpt-4.1-mini elapsed=1.292s tokens={in=186, out=24, reasoning=0, cached=0, total=210} status=completed
+[2026-02-20T16:53:27.111677]   Tool selected: compare_quarters
+[2026-02-20T16:53:27.111677]   -> action=compare_quarters
+[2026-02-20T16:53:27.111677] ROUTING: action='compare_quarters' -> execute
+[2026-02-20T16:53:27.111677] NODE execute_tool: action=compare_quarters args={}
+[2026-02-20T16:53:27.111677]   -> result: {"from_quarter": 1, "to_quarter": 16, "from_sales": 4272692.65, "to_sales": 4473887.24, "delta": 201194.58999999985, "pct_change": 4.7, "direction": "up"}
+[2026-02-20T16:53:27.111677] NODE ask_followup: iteration=1
+[2026-02-20T16:53:27.111677]   -> done (reached max iterations 1)
+[2026-02-20T16:53:27.111677] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:27.111677] FINISHED: result='{"from_quarter": 1, "to_quarter": 16, "from_sales": 4272692.65, "to_sales": 4473887.24, "delta": 201' response='' iterations=1
+[2026-02-20T16:53:27.111677] 
+============================================================
+[RUN 1] Input: Write a brief sales pitch highlighting our growth story for an investor meeting
+============================================================
+[2026-02-20T16:53:27.116345] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:27.116345]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:28.684145]   METRICS [classify]: model=gpt-4.1-mini elapsed=1.571s tokens={in=187, out=16, reasoning=0, cached=0, total=203} status=completed
+[2026-02-20T16:53:28.688406]   Tool selected: get_sales_statistics
+[2026-02-20T16:53:28.688406]   -> action=get_sales_statistics
+[2026-02-20T16:53:28.688406] ROUTING: action='get_sales_statistics' -> execute
+[2026-02-20T16:53:28.688917] NODE execute_tool: action=get_sales_statistics args={}
+[2026-02-20T16:53:28.688917]   -> result: {"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}
+[2026-02-20T16:53:28.688917] NODE ask_followup: iteration=1
+[2026-02-20T16:53:28.688917]   -> done (reached max iterations 1)
+[2026-02-20T16:53:28.688917] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:28.688917] FINISHED: result='{"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}' response='' iterations=1
+[2026-02-20T16:53:29.689760] 
+============================================================
+[RUN 2] Input: Write a brief sales pitch highlighting our growth story for an investor meeting
+============================================================
+[2026-02-20T16:53:29.689760] NODE analyze_request [v1_optimized]: iteration=0
+[2026-02-20T16:53:29.689760]   NOTE: stripped 'reasoning' param (model=gpt-4.1-mini is not a reasoning model)
+[2026-02-20T16:53:31.390926]   METRICS [classify]: model=gpt-4.1-mini elapsed=1.7s tokens={in=187, out=16, reasoning=0, cached=0, total=203} status=completed
+[2026-02-20T16:53:31.390926]   Tool selected: get_sales_statistics
+[2026-02-20T16:53:31.390926]   -> action=get_sales_statistics
+[2026-02-20T16:53:31.390926] ROUTING: action='get_sales_statistics' -> execute
+[2026-02-20T16:53:31.390926] NODE execute_tool: action=get_sales_statistics args={}
+[2026-02-20T16:53:31.390926]   -> result: {"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}
+[2026-02-20T16:53:31.390926] NODE ask_followup: iteration=1
+[2026-02-20T16:53:31.390926]   -> done (reached max iterations 1)
+[2026-02-20T16:53:31.390926] ROUTING: action='end' -> __end__
+[2026-02-20T16:53:31.390926] FINISHED: result='{"metric": "summary", "n": 16, "min": 4085315.72, "max": 4643228.91, "mean": 4421250.11}' response='' iterations=1

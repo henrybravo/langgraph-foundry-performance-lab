@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+# *.log
+# *.jsonl
+# logs/
+# test-results/
+# qa-reports/
+.env
+*.egg-info/
+dist/
+
+!.env.example
